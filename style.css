@@ -481,7 +481,7 @@ a.btn-libro:hover { border-color: var(--orange); color: var(--orange); backgroun
   box-shadow: 0 8px 32px var(--shadow);
 }
 .aliado-logo { height: 47px; object-fit: contain; max-width: 182px; }
-.aliado-logo--sq { height: 47px; width: 47px; object-fit: contain; transform: scale(5.25); transform-origin: center; }
+.aliado-logo--sq { height: 47px; width: 47px; object-fit: contain; transform: scale(3.2); transform-origin: center; }
 .aliado-item--sq { overflow: hidden; }
 .sponsor-name {
   font-size: 0.8rem;
